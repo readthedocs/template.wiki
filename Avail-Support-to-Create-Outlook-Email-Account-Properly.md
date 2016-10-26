@@ -1,0 +1,5 @@
+Microsoft Outlook allows you to manage your email messages without having to use of your web browser. You can set up your email accounts, including Gmail, AOL, Hotmail, and Yahoo, to Outlook using the internal controls that let you access your emails at one convenient place. By configuring and setting up an account to the Outlook 2013, you can access all their emails, contacts, calendars and other tasks effectively.
+
+However, you also need to create Outlook email account to make it possible, which may not be easier to do for the non-tech savvy users. If you want to know the process of Outlook 2013 email configuration, then you should avail the Microsoft customer support to get resolved all your queries related to set up your email account efficiently.
+
+The technical assistance team of Outlook will guide you step-by-step to get rid of this problem or other kinds of technical difficulties in an effective manner. The Contactforhelp, a web telephone directory, which lists the **[alternate Outlook email support phone number](http://contactforhelp.com/outlook/)** so that you can get help via the experienced technical experts.
