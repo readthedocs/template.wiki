@@ -1,0 +1,1 @@
+"Phòng khám Nam Học Hà Nội được Sở Y Hà Nội tế cấp phép hoạt động tại số 52 Nguyễn Trãi – phường Thượng Đình – quận Thanh Xuân – Hà Nội. Nằm ngay tại cổng khu chung cư cao cấp Royal City – đây là một trong những vị trí thuận lợi với nhiều nút giao thông trọng điểm đi qua, điều này sẽ giúp người bệnh có thể dễ dàng tìm được phòng khám mà không phải lãng phí thời gian và công sức.
