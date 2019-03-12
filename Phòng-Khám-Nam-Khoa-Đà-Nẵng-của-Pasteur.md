@@ -72,3 +72,4 @@ Một số trang web nói về chúng tôi
 [https://khamphukhoapasteur.jimdofree.com/kham-benh-nam-khoa/](https://khamphukhoapasteur.jimdofree.com/kham-benh-nam-khoa/)
 [http://www.khamsanphukhoa.gomilio.com/en/bai-viet/kham-benh-nam-khoa-da-nang-9](http://www.khamsanphukhoa.gomilio.com/en/bai-viet/kham-benh-nam-khoa-da-nang-9)
 [https://phongkhampasteur.gitbook.io/blog/phong-kham-benh-nam-khoa-da-nang](https://phongkhampasteur.gitbook.io/blog/phong-kham-benh-nam-khoa-da-nang)
+[Phòng khám đa khoa tại Miền Trung](https://dakhoahuutho.eu.helpdocs.com/)
