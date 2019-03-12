@@ -1,4 +1,4 @@
-Cung cấp các [phần mềm quản lý phòng khám](https://hvl.eu.helpdocs.com/phan-mem/phan-mem-quan-ly-phong-kham) đa khoa, tư nhân, răng, mắt, nhi, thai,sản phụ khoa..Phần mềm phòng khám đông y, thú y... giá rẻ trên toàn quốc liên hệ ngay địa chỉ bên dưới để được tư vấn trao đổi cụ thể hơn..
+Cung cấp các [phần mềm quản lý phòng khám](https://hvl.eu.helpdocs.com/phan-mem/phan-mem-quan-ly-phong-kham) đa khoa, tư nhân, răng, mắt, nhi, thai,sản phụ khoa..Phần mềm phòng khám đông y, thú y... giá rẻ trên toàn quốc liên hệ ngay địa chỉ bên dưới để được tư vấn trao đổi cụ thể hơn..[Phòng khám đa khoa](https://dakhoahuutho.eu.helpdocs.com/)
 
 Điện thoại : 0977545443
 
