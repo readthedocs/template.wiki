@@ -8,7 +8,7 @@ Liên hệ trực tiếp đến địa chỉ của phòng khám nam khoa Pasteur
 + Hotline: **02363811868** (gọi tư vấn + đặt lịch hẹn)
 + Fanpage : [https://vi-vn.facebook.com/pasteur.com.vn/](https://vi-vn.facebook.com/pasteur.com.vn/)
 
-Hoặc truy cập trực tiếp vào trang web của Pasteur : [http://bit.ly/2UAdCX5](http://bit.ly/2QUWGFk) để được tư vấn online miễn phí + chat và trao đổi với BS chuyên khoa và đặt lịch hẹn khám nhanh gọn
+Hoặc truy cập trực tiếp vào trang web của Pasteur : [http://bit.ly/2UAdCX5](http://bit.ly/2UAdCX5) để được tư vấn online miễn phí + chat và trao đổi với BS chuyên khoa và đặt lịch hẹn khám nhanh gọn
 
 Nam khoa là gì?
 
