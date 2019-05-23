@@ -46,9 +46,7 @@ Một điều đặc biệt là Ths. Bs. Đồng Thị Hồng Trang đã ứng d
 
 Xem thêm 1 số bài viết nói về sản phụ khoa Pasteur
 
-[https://webflow.com/khamsanphukhoa](https://webflow.com/khamsanphukhoa)
-[https://gust.com/companies/phong-kham-san-phu-khoa-pasteur](https://gust.com/companies/phong-kham-san-phu-khoa-pasteur)
-[https://stampsy.com/stamp/59248](https://stampsy.com/stamp/59248)
-[https://www.beqbe.com/phong-kham-san-phu-khoa](https://www.beqbe.com/phong-kham-san-phu-khoa)
-[https://phongkhampasteur.gitbook.io/blog/phong-kham-san-phu-khoa-o-da-nang](https://phongkhampasteur.gitbook.io/blog/phong-kham-san-phu-khoa-o-da-nang)
-[http://pasteur.emyspot.com/blog/phong-kham-phu-khoa-tot-tai-da-nang.html](http://pasteur.emyspot.com/blog/phong-kham-phu-khoa-tot-tai-da-nang.html)
+[Sức Khỏe WiKi?](https://2suckhoe.webflow.io),  
+[Mụn Rộp Sinh Dục Là Gì?](https://2suckhoe.webflow.io/posts/mun-rop-sinh-duc-la-gi-trieu-chung-cac-cach-chua-mun-rop-sinh-duc-hien-nay)? 
+[Đi ngoài ra máu](https://2suckhoe.webflow.io/posts/di-ve-sinh-ra-mau-la-bi-benh-gi-di-ngoai-ra-mau), 
+[Chi phí phá thai](https://2suckhoe.webflow.io/posts/chi-phi-pha-thai-tai-benh-vien-phu-san-2019)
