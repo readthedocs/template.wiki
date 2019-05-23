@@ -65,5 +65,3 @@ Một số thủ thuật, phẫu thuật của chuyên khoa tiết niệu đư�
 Một số trang web nói về chúng tôi
 
 [Khám nam khoa là khám những gì](https://bacsionline.org/di-kham-nam-khoa-la-kham-nhung-gi.html)
-
-[Địa chỉ khám nam khoa ở Hà Nội](https://thaihaclinic.webflow.io/tin-tuc/top-15-phong-kham-nam-khoa-uy-tin-tai-ha-noi-ban-nen-biet)
