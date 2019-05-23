@@ -7,7 +7,7 @@ Zalo hỗ trợ : 0977545443
 Email: phanmemhvl@gmail.com
 
 Hoặc truy cập trực tiếp vào website : [http://phanmemhvl.com/phan-mem-quan-ly-phong-kham/](http://phanmemhvl.com/phan-mem-quan-ly-phong-kham/) để xem đầy đủ và chi tiết hơn cũng như liên hệ với chúng tôi nhé.
-
+[Phòng khám tư tại Hà Nội](https://bacsionline.org/danh-sach-cac-phong-kham-da-khoa-tu-nhan-tai-ha-noi.html) để xem đầy đủ và chi tiết danh sách phòng khám đa khoa tại Hà Nội nhé.
 ![](https://camo.githubusercontent.com/3942744ac908bc14971242c85b28ec71d921cb95/687474703a2f2f7068616e6d656d68766c2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f31322f70682545312542412541376e2d6d2545312542422538316d2d71752545312542412541336e2d6c2543332542442d70682543332542326e672d6b682543332541316d2e6a7067)
 
 1/ Vì sao lựa chọn phần mềm phòng khám HVL
@@ -75,4 +75,4 @@ Quản lý danh mục kết luận và đề nghị
 Kết luận, đề nghị sẽ được liên kết tới mẫu biểu bác sĩ lựa chọn khi khám chữa bệnh
 
 Cho phép người dùng thêm mới hoặc sửa xóa kết luận, đề nghị..
-
+Xem thêm: [Mụn Rộp Sinh Dục Là Gì?](https://2suckhoe.webflow.io/posts/mun-rop-sinh-duc-la-gi-trieu-chung-cac-cach-chua-mun-rop-sinh-duc-hien-nay)?
