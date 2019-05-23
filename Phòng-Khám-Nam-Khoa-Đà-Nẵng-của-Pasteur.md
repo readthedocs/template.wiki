@@ -8,7 +8,7 @@ Liên hệ trực tiếp đến địa chỉ của phòng khám nam khoa Pasteur
 + Hotline: **02363811868** (gọi tư vấn + đặt lịch hẹn)
 + Fanpage : [https://vi-vn.facebook.com/pasteur.com.vn/](https://vi-vn.facebook.com/pasteur.com.vn/)
 
-Hoặc truy cập trực tiếp vào trang web của Pasteur : [http://bit.ly/2QUWGFk](http://bit.ly/2QUWGFk) để được tư vấn online miễn phí + chat và trao đổi với BS chuyên khoa và đặt lịch hẹn khám nhanh gọn
+Hoặc truy cập trực tiếp vào trang web của Pasteur : [http://bit.ly/2UAdCX5](http://bit.ly/2QUWGFk) để được tư vấn online miễn phí + chat và trao đổi với BS chuyên khoa và đặt lịch hẹn khám nhanh gọn
 
 Nam khoa là gì?
 
@@ -64,12 +64,4 @@ Một số thủ thuật, phẫu thuật của chuyên khoa tiết niệu đư�
 
 Một số trang web nói về chúng tôi
 
-[https://www.surveymonkey.com/r/XSYDPMB](https://www.surveymonkey.com/r/XSYDPMB)
-[https://www.bebee.com/producer/@phong-kham-pasteur/a-ch-kham-nam-khoa-t-t-t-i-a-n-ng](https://www.bebee.com/producer/@phong-kham-pasteur/a-ch-kham-nam-khoa-t-t-t-i-a-n-ng)
-[https://dribbble.com/shots/5574171-Phong-kham-nam-khoa-da-nang](https://dribbble.com/shots/5574171-Phong-kham-nam-khoa-da-nang)
-[http://pasteur.emyspot.com/blog/phong-kham-nam-khoa-da-nang.html](http://pasteur.emyspot.com/blog/phong-kham-nam-khoa-da-nang.html)
-[https://readymag.com/phongkhampasteur/phong-kham-nam-khoa/](https://readymag.com/phongkhampasteur/phong-kham-nam-khoa/)
-[https://khamphukhoapasteur.jimdofree.com/kham-benh-nam-khoa/](https://khamphukhoapasteur.jimdofree.com/kham-benh-nam-khoa/)
-[http://www.khamsanphukhoa.gomilio.com/en/bai-viet/kham-benh-nam-khoa-da-nang-9](http://www.khamsanphukhoa.gomilio.com/en/bai-viet/kham-benh-nam-khoa-da-nang-9)
-[https://phongkhampasteur.gitbook.io/blog/phong-kham-benh-nam-khoa-da-nang](https://phongkhampasteur.gitbook.io/blog/phong-kham-benh-nam-khoa-da-nang)
-[Phòng khám đa khoa tại Miền Trung](https://dakhoahuutho.eu.helpdocs.com/)
+[Khám nam khoa là khám những gì](https://bacsionline.org/di-kham-nam-khoa-la-kham-nhung-gi.html)
