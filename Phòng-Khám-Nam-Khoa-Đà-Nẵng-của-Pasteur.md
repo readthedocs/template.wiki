@@ -1,7 +1,9 @@
 **
 	<a href="https://trello.com/khamnamkhoahn">Khám nam khoa ở đâu tốt nhất</a>**? Địa chỉ phòng khám nam khoa Đà Nẵng**? Phòng khám tư nhân nam khoa ? Khám và chữa trị các bệnh xã hội yếu sinh lý ở nam giới.. Đó là câu hỏi của rất nhiều người đang tìm kiếm hiện nay.. Ở bài viết này mình xin giới thiệu đến các bạn địa chỉ khám và điều trị bệnh nam khoa tại phòng khám Pasteur
 Đăng kí khám nam khoa 320k <a href="http://http://bit.ly/chat-voi-bac-si-tot-nhat">TẠI ĐÂY</a>
-![khám nam khoa pasteur](https://pasteur.com.vn/frontend/medias/Chuyen%20Khoa/tiet%20nieu%20nam%20khoa/TN-NK.jpg)
+<a href="http://bit.ly/nhan-tu-van-suc-khoe-mien-phi">
+![khám nam khoa pasteur](https://media.licdn.com/dms/image/C5112AQGlWzSAsx7pqw/article-cover_image-shrink_720_1280/0?e=1570060800&v=beta&t=fiOphlN518TSIoK85oHOSw2oSBIYmDHKGNsI_dOO5Ig)
+</a>
 
 Liên hệ trực tiếp đến địa chỉ của phòng khám nam khoa Pasteur dưới đây để được tư vấn, trao đổi,thăm khám đầy đủ
 
