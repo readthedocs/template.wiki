@@ -8,7 +8,7 @@
 Liên hệ trực tiếp đến địa chỉ của phòng khám nam khoa Pasteur dưới đây để được tư vấn, trao đổi,thăm khám đầy đủ
 
 + Địa chỉ: Lô 19 - Nguyễn Tường Phổ - Hòa Minh - Liên Chiểu - Đà Nẵng
-+ Hotline: **0366.880.866** và **0365.115.116**(gọi tư vấn + đặt lịch hẹn)
++ Hotline: **0366.880.866** và **0365.115.116** (gọi tư vấn + đặt lịch hẹn)
 + Fanpage : [https://www.facebook.com/Suckhoetaihanoi/](https://www.facebook.com/Suckhoetaihanoi/)
 
 <a href="http://bit.ly/2VB6Tsu">![Khám nam khoa chỉ với 320k](https://imgur.com/tBtPfm4.jpg)</a>
