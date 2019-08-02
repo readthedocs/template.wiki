@@ -48,7 +48,9 @@ Ngoài ra với hệ thống xét nghiệm hiện đại và đồng bộ giúp 
 Một số thủ thuật, phẫu thuật của chuyên khoa tiết niệu được điều trị trực tiếp tại Pasteur
 
 1/ Cắt bao quy đầu bằng máy khâu bấm tự động (Stapler) với rất nhiều lợi ích vượt trội hơn so với phương pháp thông thường:
+
 <a href="http://bit.ly/2VB6Tsu">![Khám nam khoa chỉ với 320k](https://imgur.com/tBtPfm4.jpg)</a>
+
 ·      Rút gọn thời gian thủ thuật, khoảng 5-10 phút cho toàn bộ quá trình
 
 ·      Chảy máu rất ít
