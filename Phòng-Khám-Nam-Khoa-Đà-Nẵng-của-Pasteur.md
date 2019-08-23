@@ -32,6 +32,8 @@ kham-benh-tiet-nieu-nam-khoa
 
 Những triệu chứng nào thuộc chuyên ngành nam khoa
 
+[Phòng khám nam khoa hà nội](https://readthedocs.org/projects/top-7-dia-chi-phong-kham-nam-khoa-uy-tin-tai-ha-noi-2019/)
+
 1. Các biểu hiện của dương vật: Dương vật mềm xìu khi quan hệ, hay dương vật cương cứng quá mức và kéo dài,…
 
 2. Các biểu hiện của vấn đề xuất tinh: Xuất tinh sớm, xuất tinh ra máu, đau khi xuất tinh,…
