@@ -18,6 +18,8 @@ Nam khoa là gì?
 
 Là một chuyên khoa chuyên khám nam khoa và điều trị các bệnh lý về cơ quan sinh sản Nam giới và nó có liên quan mật thiết với chuyên ngành Tiết niệu, các biểu hiện của bệnh lý Nam khoa và Tiết niệu thường dễ nhầm lẫn với nhau, để vấn đề điều trị được chính xác và để đạt được hiệu quả cao thì cần có một bác sỹ chuyên khoa.
 
+<a href="http://bit.ly/2UAdCX5">![Khám nam khoa chỉ với 280K](https://media.licdn.com/dms/image/C5112AQHYpff1tJSPNg/article-inline_image-shrink_1000_1488/0?e=1571875200&v=beta&t=c6mOWZBaUaRVLwBXWu0PH1BPKs3P4H5NrhT7ptBePWE)</a>
+
 Những bệnh lý đàn ông thường tế nhị và nhạy cảm, vì vậy bên cạnh việc đòi hỏi người Bác sỹ phải có kiến thức chuyên môn tốt thì cần có nơi khám bệnh kín đáo, đầy đủ trang thiết bị hỗ trợ cho việc khám và chẩn đoán bệnh.
 
 Các bệnh lý nam khoa thường gặp:
