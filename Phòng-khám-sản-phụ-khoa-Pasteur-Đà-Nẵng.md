@@ -3,7 +3,7 @@ Giới thiệu địa chỉ phòng khám sản phụ pasteur Đà Nẵng cho kh�
 Địa chỉ
 
 + Địa chỉ: Lô 19 - Nguyễn Tường Phổ - Hòa Minh - Liên Chiểu - Đà Nẵng
-+ Hotline: 02363811868 (gọi tư vấn + đặt lịch hẹn)
++ Hotline: 0386977199 (gọi tư vấn + đặt lịch hẹn)
 + Truy cập vào : [https://pasteur.com.vn/san-phu-khoa](https://pasteur.com.vn/san-phu-khoa) để xem đầy đủ hơn về đơn vị khám sản phụ khoa cũng như được các bác sĩ tư vấn + trao đổi và thăm khám đầy đủ hơn
 
 Sản phụ khoa là 1 trong những chuyên khoa mũi nhọn được rất nhiều bệnh nhân đánh giá cao vì dưới sự dẫn dắt của BS Đồng Thị Hồng Trang có nhiều năm làm việc ở các bệnh lớn trong và ngoài nước (Bv Trung Ương Huế, BV Đại học Y Dược Huế, BV Từ Dũ, Bv Gia Đình Đà Nẵng, BV Pau và BV Bayonne) nhưng quan trọng nhất là sự tận tâm, nhiệt huyết của mình khiến rất nhiều bệnh nhân, sản phụ tin tưởng. Chỉ một thời gian ngắn đã đẩy đơn vị thành một trong những mũi nhọn mạnh nhất của Pasteur. 
