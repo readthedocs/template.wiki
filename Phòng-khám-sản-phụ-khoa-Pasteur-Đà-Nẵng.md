@@ -46,7 +46,7 @@ Một điều đặc biệt là Ths. Bs. Đồng Thị Hồng Trang đã ứng d
 
 Xem thêm 1 số bài viết nói về sản phụ khoa Pasteur
 
-[Sức Khỏe WiKi?](https://2suckhoe.webflow.io),  
-[Mụn Rộp Sinh Dục Là Gì?](https://2suckhoe.webflow.io/posts/mun-rop-sinh-duc-la-gi-trieu-chung-cac-cach-chua-mun-rop-sinh-duc-hien-nay)? 
-[Đi ngoài ra máu](https://2suckhoe.webflow.io/posts/di-ve-sinh-ra-mau-la-bi-benh-gi-di-ngoai-ra-mau), 
-[Chi phí phá thai](https://2suckhoe.webflow.io/posts/chi-phi-pha-thai-tai-benh-vien-phu-san-2019)
+* http://vinhdlp.over-blog.com/2018/10/phong-kham-phu-khoa-da-nang.html
+* http://khambenhdanang.blogspot.com/2018/09/phong-kham-san-phu-khoa-da-nang.html
+* https://getpocket.com/@da-khoa-pasteur/share/3716344
+* http://pasteur.emyspot.com/blog/phong-kham-phu-khoa-tot-tai-da-nang.html
