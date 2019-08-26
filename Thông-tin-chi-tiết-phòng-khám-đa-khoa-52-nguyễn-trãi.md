@@ -1,1 +1,0 @@
-Phòng khám đa khoa 52 nguyễn trãi lừa đảo.. Ăn tiền của khách hàng.. Súc Vật, súc sinh, tẩy chay nó
