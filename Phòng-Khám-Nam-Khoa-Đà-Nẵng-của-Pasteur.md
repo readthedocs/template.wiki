@@ -1,105 +1,63 @@
-<a href="https://pasteur.com.vn/tiet-nieu-nam-khoa">Khám nam khoa ở đâu tốt nhất</a>? tại Đà Nẵng Giới thiệu chuyên khoa phòng khám nam khoa - tiết niệu ở Đà Nẵng tại đa khoa Pasteur cung cấp các dịch vụ chẩn đoán, điều trị các bệnh về nam khoa tiết niệu đầy đủ sâu rộng với đội ngũ bác sĩ giỏi cũng như trang thiết bị hiện đại hiện nay...
-
-Nếu cần tư vấn + thăm khám tư vấn cụ thể hơn có thể liên hệ trực tiếp đến địa chỉ khám nam khoa của Pasteur 
-
-+ Địa chỉ: Lô 19 - Nguyễn Tường Phổ - Hòa Minh - Liên Chiểu - Đà Nẵng
-+ Hotline: 02363811868 (gọi tư vấn + đặt lịch hẹn)
-+ Fanpage: https://www.facebook.com/pasteur.com.vn/
-
-![](https://pasteur.com.vn/frontend/medias/Chuyen%20Khoa/tiet%20nieu%20nam%20khoa/SHDH.jpg)
-
-A. CHUYÊN NGÀNH TIẾT NIỆU
-Tiết niệu là gì?
-Chuyên khoa tiết niệu là một chuyên ngành phẫu phẫu thuật các bệnh lý hệ tiết niệu và hệ sinh dục của nam và nữ. Mặc dù đây là một chuyên khoa phẫu thuật nhưng các bác sỹ tiết niệu cần phải có kiến thức về nội khoa, nhi khoa, phụ khoa và các chuyên khoa liên quan khác. Chính vì vậy mà các bác sỹ cần phải trải qua một thời gian học tập và rèn luyện lâu dài mới có kiến thức chuyên sâu về lĩnh vực này.
-
-Chuyên khoa tiết niệu chuyên khám, tư vấn và điều trị các bệnh lý:
-
-1. Sỏi hệ niệu: Sỏi thận, sỏi niệu quản, sỏi bàng quang, sỏi kẹt niệu đạo,…
-
-2. Các ung thư đường tiết niệu: Ung thư thận, ung thư đường tiết niệu trên, ung thư bàng quang,…
-
-3. Bệnh lý tiền liệt tuyến: ung thư tiền liệt tuyến, u xơ tiền liệt tuyến, viêm tiền liệt tuyến,…
-
-4. Các bệnh lý bẩm sinh: Hẹp bao quy đầu, dị tật lỗ tiểu thấp, tràn dịch màng tinh hoàn, nang thừng tinh,….
-
-5. Các bệnh lý nhiễm trùng: Viêm bàng quang, viêm niệu đạo,…
-
-6. Các rối loạn tiểu tiện: Tiểu đêm, tiểu dầm,…
-
-7. Ung thư cơ quan sinh sản: Ung thư dương vật, ung thư tinh hoàn,…
-
-phong-kham-tiet-nieu-nam-khoa-pasteur
-
-Những triệu chứng nào thuộc chuyên ngành tiết niệu?
-
-1. Khi có các dấu hiệu bất thường về màu sắc nước tiểu: Tiểu máu (nước tiểu có màu đỏ hoặc màu hồng), tiểu mủ (nước tiểu có màu đục hoặc vẩn đục),…
-
-2. Khi có các triệu chứng bất thường của vấn đề đi tiểu: Bí tiểu, tiểu lắt nhắt liên tục, tiểu khó, tiểu buốt rát khó chịu,…
-
-3. Khi có triệu chứng đau: Đau lâm râm hoặc đau quặn từng cơn vùng hông lung 1 hoặc 2 bên, đau tức vùng dưới rối,…
-
-4. Hoặc các phát hiện các khối u: Có khối u gồ lên ở vùng hông lưng 1 hoặc 2 bên, vùng dưới rối, u ở vùng bẹn – bìu 1 hoặc 2 bên
-
-5. Khi có bất thường ở cơ quan sinh dục: Bao quy đầu không kéo lên được hoặc kéo lên có biểu hiện vòng thắt quy đầu lại (hẹp bao quy đầu), lỗ tiểu nằm ở phía dưới của quy đầu (dị tật lỗ tiểu thấp)
-
-B. CHUYÊN NGÀNH NAM KHOA
-Nam khoa là gì?
-Là một chuyên khoa chuyên khám nam khoa và điều trị các bệnh lý về cơ quan sinh sản Nam giới và nó có liên quan mật thiết với chuyên ngành Tiết niệu, các biểu hiện của bệnh lý Nam khoa và Tiết niệu thường dễ nhầm lẫn với nhau, để vấn đề điều trị được chính xác và để đạt được hiệu quả cao thì cần có một bác sỹ chuyên khoa.
-
-Những bệnh lý đàn ông thường tế nhị và nhạy cảm, vì vậy bên cạnh việc đòi hỏi người Bác sỹ phải có kiến thức chuyên môn tốt thì cần có nơi khám bệnh kín đáo, đầy đủ trang thiết bị hỗ trợ cho việc khám và chẩn đoán bệnh.
-
-Các bệnh lý nam khoa thường gặp:
-
-1. Rối loạn tình dục nam giới (yếu sinh lý): Rối loạn cương dương, rối loạn xuất tinh,…
-
-2. Sinh sản nam: Vô sinh nam (hiếm muộn), tránh thai nam (triệt sản)
-
-3. Các bệnh lý lây truyền qua đường tình dục: Giang mai, lậu cầu, sùi mào ga sinh dục,…
-
-kham-benh-tiet-nieu-nam-khoa
-
-Những triệu chứng nào thuộc chuyên ngành nam khoa
-
-1. Các biểu hiện của dương vật: Dương vật mềm xìu khi quan hệ, hay dương vật cương cứng quá mức và kéo dài,…
-
-2. Các biểu hiện của vấn đề xuất tinh: Xuất tinh sớm, xuất tinh ra máu, đau khi xuất tinh,…
-
-3. Các biểu hiện của bệnh lý lây nhiễm: chảy mủ hoặc dịch bất thường ở đường đi tiểu, u sùi ở quy đầu hoặc thân dương vật,…
-
-4. Đau tức vùng bẹn bìu có thể gặp trong giãn tính mạch thừng tinh
-
-Tại phòng khám pasteur được trang bị đầy đủ trang thiết bị phục vụ cho chẩn đoán và Khám tiết niệu - Nam Khoa như hệ thống xquang kỹ thuật số, máy siêu âm Avius (dòng siêu âm cao cấp của Hitachi), máy cắt lớp đa lát cắt (CT scanner) cho phép phát hiện được các tổn thương với kích thước nhỏ (sỏi, u) và các bất thường khác của hệ niệu.
-
-Ngoài ra với hệ thống xét nghiệm hiện đại và đồng bộ giúp phát hiện các bệnh lý khác như bệnh lý lây truyền qua đường tình dục, bệnh lý viêm nhiễm tiết niệu, bệnh lý nam khoa,...
-
-Một số thủ thuật, phẫu thuật của chuyên khoa tiết niệu được điều trị trực tiếp tại Pasteur
-
-1/ Cắt bao quy đầu bằng máy khâu bấm tự động (Stapler) với rất nhiều lợi ích vượt trội hơn so với phương pháp thông thường:
-
-·      Rút gọn thời gian thủ thuật, khoảng 5-10 phút cho toàn bộ quá trình
-
-·      Chảy máu rất ít
-
-·      Giảm thiểu tối đa nhiễm khuẩn
-
-·      Giảm sưng nề sau mổ so với phương pháp thông thường
-
-·      Thẩm mỹ
-
-2/ Phẫu thuật thắt ống dẫn tinh
-
-3/ Phẫu thuật điều trị giãn tĩnh mạch thừng tinh
-
-4/ Điều trị cắt đốt sùi mào gà sinh dục 
-
-5/ Bóc u vùng sinh dục
-
-Các phẫu thuật khác được thực hiện bởi chính các bác sĩ Pasteur ở các bệnh viện liên kết như Bv Hoàn Mỹ, Bv Tâm Trí,... Đặc biệt THS BS Đặng Thanh Bình đã ứng dụng thành công phẫu thuật nội soi trong nhiều bệnh lý tiết niệu nam khoa như phẫu thuật nội soi lấy sỏi tiết niệu (sỏi niệu quản), tán sỏi tiết niệu ngược dòng qua nội soi (sỏi niệu quản, sỏi bàng quang), phẫu thuật nội soi cắt đốt u xơ tiền liệt tuyến... với nhiều ưu điểm: hồi phục nhanh sau mổ, ít đau hơn so với phương pháp mổ truyền thống, thẩm mỹ do sẹo nhỏ.
-
-Xem thêm 
-
-* https://www.linkedin.com/pulse/phong-kham-nam-khoa-da-nang-jesica-alaba
-* http://khambenhodanang.mystrikingly.com/blog/kham-nam-khoa-da-nang
-* https://www.surveymonkey.com/r/XSYDPMB
-* http://khamthaidanang.over-blog.com/2018/12/phong-kham-nam-khoa-tot
-* https://khamnamkhoa.webflow.io/
+<p><a href="https://trello.com/khamnamkhoahn" rel="nofollow">Khám nam khoa ở đâu tốt nhất</a>? Hà Nội ƯU ĐÃI 320K cho 10 bệnh nhân trong ngày <a href="http://bit.ly/kham-nam-khoa-th" rel="nofollow">TẠI ĐÂY</a>:  Địa chỉ <a href="http://khambenhnamkhoa.com.vn/dia-chi-phong-kham-nam-khoa-uy-tin-o-ha-noi-12WEFA76.html" rel="nofollow">phòng khám nam khoa</a> Đà Nẵng**? Phòng khám tư nhân nam khoa ? Khám và chữa trị các bệnh xã hội yếu sinh lý ở nam giới.. Đó là câu hỏi của rất nhiều người đang tìm kiếm hiện nay.. Ở bài viết này mình xin giới thiệu đến các bạn địa chỉ khám và điều trị bệnh nam khoa tại phòng khám Pasteur
+Đăng kí khám nam khoa 320k <a href="http://http://bit.ly/chat-voi-bac-si-tot-nhat" rel="nofollow">TẠI ĐÂY</a>
+<a href="http://bit.ly/nhan-tu-van-suc-khoe-mien-phi" rel="nofollow">
+<img src="https://camo.githubusercontent.com/6da37132c72b256c97da2cc2d09c66afd3f39b18/68747470733a2f2f6d656469612e6c6963646e2e636f6d2f646d732f696d6167652f43353131324151476c577a53417378377071772f61727469636c652d636f7665725f696d6167652d736872696e6b5f3732305f313238302f303f653d3135373030363038303026763d6265746126743d66694f70686c4e3531385453496f4b38356f484f5377326f534249596d44484b474e73495f644f4f354967" alt="khám nam khoa pasteur" data-canonical-src="https://media.licdn.com/dms/image/C5112AQGlWzSAsx7pqw/article-cover_image-shrink_720_1280/0?e=1570060800&amp;v=beta&amp;t=fiOphlN518TSIoK85oHOSw2oSBIYmDHKGNsI_dOO5Ig">
+</a></p>
+<p>Liên hệ trực tiếp đến địa chỉ của phòng khám nam khoa Pasteur dưới đây để được tư vấn, trao đổi,thăm khám đầy đủ</p>
+<ul>
+<li>Địa chỉ: Lô 19 - Nguyễn Tường Phổ - Hòa Minh - Liên Chiểu - Đà Nẵng</li>
+<li>Hotline: <strong>0366.880.866</strong> và <strong>0365 115 116</strong> (gọi tư vấn + <a href="http://bit.ly/bacsiclinic-tuvan" rel="nofollow">đặt lịch hẹn khám</a>)</li>
+<li>Fanpage : <a href="https://www.facebook.com/11thaihaclinic" rel="nofollow">https://www.facebook.com/Suckhoetaihanoi/</a>
+</li>
+</ul>
+<p><a href="http://bit.ly/2VB6Tsu" rel="nofollow"><img src="https://camo.githubusercontent.com/bf0dd2bf772aa29921f313a2589aa86e5ba34b4c/68747470733a2f2f696d6775722e636f6d2f74427450666d342e6a7067" alt="Khám nam khoa chỉ với 320k" data-canonical-src="https://imgur.com/tBtPfm4.jpg"></a></p>
+<p>Hoặc truy cập trực tiếp vào trang web của Pasteur : <a href="http://bit.ly/2UAdCX5" rel="nofollow">http://bit.ly/2UAdCX5</a> để được tư vấn online miễn phí + chat và trao đổi với BS chuyên khoa và đặt lịch hẹn khám nhanh gọn</p>
+<p>Nam khoa là gì?</p>
+<p>Là một chuyên khoa chuyên khám nam khoa và điều trị các bệnh lý về cơ quan sinh sản Nam giới và nó có liên quan mật thiết với chuyên ngành Tiết niệu, các biểu hiện của bệnh lý Nam khoa và Tiết niệu thường dễ nhầm lẫn với nhau, để vấn đề điều trị được chính xác và để đạt được hiệu quả cao thì cần có một bác sỹ chuyên khoa.</p>
+<p><a href="http://bit.ly/2UAdCX5" rel="nofollow"><img src="https://camo.githubusercontent.com/338313064df83db7e2657f43565633b11048c9e4/68747470733a2f2f6d656469612e6c6963646e2e636f6d2f646d732f696d6167652f43353131324151485970666631744a53504e672f61727469636c652d696e6c696e655f696d6167652d736872696e6b5f313030305f313438382f303f653d3135373138373532303026763d6265746126743d63366d4f575a4261556152564c77425857753050483142504b7333503448354e7268543770744265505745" alt="Khám nam khoa chỉ với 280K" data-canonical-src="https://media.licdn.com/dms/image/C5112AQHYpff1tJSPNg/article-inline_image-shrink_1000_1488/0?e=1571875200&amp;v=beta&amp;t=c6mOWZBaUaRVLwBXWu0PH1BPKs3P4H5NrhT7ptBePWE"></a></p>
+<p>Những bệnh lý đàn ông thường tế nhị và nhạy cảm, vì vậy bên cạnh việc đòi hỏi người Bác sỹ phải có kiến thức chuyên môn tốt thì cần có nơi khám bệnh kín đáo, đầy đủ trang thiết bị hỗ trợ cho việc khám và chẩn đoán bệnh.</p>
+<p>Các bệnh lý nam khoa thường gặp:</p>
+<ol>
+<li>
+<p>Rối loạn tình dục nam giới (yếu sinh lý): Rối loạn cương dương, rối loạn xuất tinh,…</p>
+</li>
+<li>
+<p>Sinh sản nam: Vô sinh nam (hiếm muộn), tránh thai nam (triệt sản)</p>
+</li>
+<li>
+<p>Các bệnh lý lây truyền qua đường tình dục: Giang mai, lậu cầu, sùi mào ga sinh dục,…</p>
+</li>
+</ol>
+<p>kham-benh-tiet-nieu-nam-khoa</p>
+<p>Những triệu chứng nào thuộc chuyên ngành nam khoa</p>
+<p><a href="https://readthedocs.org/projects/top-7-dia-chi-phong-kham-nam-khoa-uy-tin-tai-ha-noi-2019/" rel="nofollow">Phòng khám nam khoa hà nội</a></p>
+<ol>
+<li>
+<p>Các biểu hiện của dương vật: Dương vật mềm xìu khi quan hệ, hay dương vật cương cứng quá mức và kéo dài,…</p>
+</li>
+<li>
+<p>Các biểu hiện của vấn đề xuất tinh: Xuất tinh sớm, xuất tinh ra máu, đau khi xuất tinh,…</p>
+</li>
+<li>
+<p>Các biểu hiện của bệnh lý lây nhiễm: chảy mủ hoặc dịch bất thường ở đường đi tiểu, u sùi ở quy đầu hoặc thân dương vật,…</p>
+</li>
+<li>
+<p>Đau tức vùng bẹn bìu có thể gặp trong giãn tính mạch thừng tinh</p>
+</li>
+</ol>
+<p>Tại phòng khám pasteur được trang bị đầy đủ trang thiết bị phục vụ cho chẩn đoán và Khám tiết niệu - Nam Khoa như hệ thống xquang kỹ thuật số, máy siêu âm Avius (dòng siêu âm cao cấp của Hitachi), máy cắt lớp đa lát cắt (CT scanner) cho phép phát hiện được các tổn thương với kích thước nhỏ (sỏi, u) và các bất thường khác của hệ niệu.</p>
+<p>Ngoài ra với hệ thống xét nghiệm hiện đại và đồng bộ giúp phát hiện các bệnh lý khác như bệnh lý lây truyền qua đường tình dục, bệnh lý viêm nhiễm tiết niệu, bệnh lý nam khoa,...</p>
+<p>Một số thủ thuật, phẫu thuật của chuyên khoa tiết niệu được điều trị trực tiếp tại Pasteur</p>
+<p>1/ Cắt bao quy đầu bằng máy khâu bấm tự động (Stapler) với rất nhiều lợi ích vượt trội hơn so với phương pháp thông thường:</p>
+<p><a href="http://bit.ly/2VB6Tsu" rel="nofollow"><img src="https://camo.githubusercontent.com/bf0dd2bf772aa29921f313a2589aa86e5ba34b4c/68747470733a2f2f696d6775722e636f6d2f74427450666d342e6a7067" alt="Khám nam khoa chỉ với 320k" data-canonical-src="https://imgur.com/tBtPfm4.jpg"></a></p>
+<p>·      Rút gọn thời gian thủ thuật, khoảng 5-10 phút cho toàn bộ quá trình</p>
+<p>·      Chảy máu rất ít</p>
+<p>·      Giảm thiểu tối đa nhiễm khuẩn</p>
+<p>·      Giảm sưng nề sau mổ so với phương pháp thông thường</p>
+<p>·      Thẩm mỹ</p>
+<p>2/ Phẫu thuật thắt ống dẫn tinh</p>
+<p>3/ Phẫu thuật điều trị giãn tĩnh mạch thừng tinh</p>
+<p>4/ Điều trị cắt đốt sùi mào gà sinh dục</p>
+<p>5/ Bóc u vùng sinh dục</p>
+<p>Một số trang web nói về chúng tôi</p>
+<p><a href="https://bacsionline.org/di-kham-nam-khoa-la-kham-nhung-gi.html" rel="nofollow">Khám nam khoa là khám những gì</a></p>
