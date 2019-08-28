@@ -51,3 +51,4 @@ Xem thêm 1 số bài viết nói về sản phụ khoa Pasteur
 * http://khambenhdanang.blogspot.com/2018/09/phong-kham-san-phu-khoa-da-nang.html
 * https://getpocket.com/@da-khoa-pasteur/share/3716344
 * http://pasteur.emyspot.com/blog/phong-kham-phu-khoa-tot-tai-da-nang.html
+* [Địa chỉ khám phụ khoa](https://www.linkedin.com/pulse/top-50-dia-chi-phong-kham-phu-khoa-uy-tin-nhat-o-ha-noi-pham-huan/)
