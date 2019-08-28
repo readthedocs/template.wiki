@@ -1,4 +1,5 @@
 Giới thiệu địa chỉ [phòng khám phụ khoa uy tín](https://trello.com/khamphukhoahanoi/) cho khách hàng tham khảo... Pasteur là 1 trong những [phòng khám đa khoa](https://pasteur.com.vn/) tư nhân mới mở trên địa bàn thành phố Đà Nẵng nhưng đã và đang phát triển và nhận được rất nhiều thiện cảm cũng như đánh giá tốt của người dân tại đây...
+Ưu đãi gói khám phụ khoa 320k [TẠI ĐÂY](http://bit.ly/chat-voi-bac-si-tot-nhat)
 
 Địa chỉ
 
