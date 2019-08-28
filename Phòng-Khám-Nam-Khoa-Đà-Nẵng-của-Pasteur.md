@@ -22,7 +22,7 @@
 <p>Rối loạn tình dục nam giới (yếu sinh lý): Rối loạn cương dương, rối loạn xuất tinh,…</p>
 </li>
 <li>
-<p>Sinh sản nam: Vô sinh nam (hiếm muộn), tránh thai nam (triệt sản)</p>
+<p>Sinh sản nam:  (hiếm muộn), tránh thai nam (triệt sản)</p>
 </li>
 <li>
 <p>Các bệnh lý lây truyền qua đường tình dục: Giang mai, lậu cầu, sùi mào ga sinh dục,…</p>
@@ -36,7 +36,7 @@
 <p>Các biểu hiện của dương vật: Dương vật mềm xìu khi quan hệ, hay dương vật cương cứng quá mức và kéo dài,…</p>
 </li>
 <li>
-<p>Các biểu hiện của vấn đề xuất tinh: Xuất tinh sớm, xuất tinh ra máu, đau khi xuất tinh,…</p>
+<p>Các biểu hiện của vấn đề xuất tinh: , xuất tinh ra máu, đau khi xuất tinh,…</p>
 </li>
 <li>
 <p>Các biểu hiện của bệnh lý lây nhiễm: chảy mủ hoặc dịch bất thường ở đường đi tiểu, u sùi ở quy đầu hoặc thân dương vật,…</p>
