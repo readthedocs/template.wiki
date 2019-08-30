@@ -21,7 +21,7 @@ Nếu cần tư vấn + thăm khám tư vấn cụ thể hơn có thể liên h�
 <ul>
 <li>Địa chỉ: Lô 19 - Nguyễn Tường Phổ - Hòa Minh - Liên Chiểu - Đà Nẵng</li>
 <li>Hotline: <strong>0366.880.866</strong> và <strong>0365 115 116</strong> (gọi tư vấn + <a href="http://bit.ly/bacsiclinic-tuvan" rel="nofollow">đặt lịch hẹn khám</a>)</li>
-<li>Fanpage : <a href="https://www.facebook.com/11thaihaclinic" rel="nofollow">https://www.facebook.com/Suckhoetaihanoi/</a>
+<li>Fanpage : <a href="https://www.facebook.com/Suckhoetaihanoi/" rel="nofollow">https://www.facebook.com/Suckhoetaihanoi/</a>
 </li>
 </ul>
 <p><a href="http://bit.ly/2VB6Tsu" rel="nofollow"><img src="https://camo.githubusercontent.com/bf0dd2bf772aa29921f313a2589aa86e5ba34b4c/68747470733a2f2f696d6775722e636f6d2f74427450666d342e6a7067" alt="Khám nam khoa chỉ với 320k" data-canonical-src="https://imgur.com/tBtPfm4.jpg"></a></p>
