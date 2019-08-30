@@ -31,7 +31,7 @@ Nếu bạn chuẩn bị chào đón thành viên mới trong gia đình, Pasteu
 
 - Khám và tư vấn tiền hôn nhân
 
-- Điều trị bệnh lý phụ khoa: Pasteur được trang bị đầy đủ các phương tiện để chẩn đoán và điều trị các bệnh lý hay gặp của phụ nữ như viêm nhiễm phụ khoa (đặt thuốc, áp lạnh,...), các bệnh lý phụ khoa lây truyền qua đường tình dục, rối loạn kinh nguyệt, các bệnh lý u nang, ung thư buồng trứng.
+- Điều trị bệnh lý phụ khoa: Pasteur được trang bị đầy đủ các phương tiện để chẩn đoán và điều trị các bệnh lý hay gặp của phụ nữ như viêm nhiễm phụ khoa (đặt thuốc, áp lạnh,...), các bệnh lý phụ khoa lây truyền qua đường tình dục, rối loạn kinh nguyệt, các bệnh lý u nang, ung thư buồng trứng... là [địa chỉ khám phụ khoa](https://www.linkedin.com/pulse/top-50-dia-chi-phong-kham-phu-khoa-uy-tin-nhat-o-ha-noi-pham-huan/) uy tín ở Hà Nội
 
 Một điều đặc biệt là Ths. Bs. Đồng Thị Hồng Trang đã ứng dụng thành công rất nhiều trường hợp phẫu thuật nội soi cho các bệnh lý phụ khoa với nhiều ưu điểm: hồi phục nhanh sau mổ, ít đau hơn so với phương pháp mổ truyền thống, và thẩm mỹ với sẹo mổ nhỏ. 
 
