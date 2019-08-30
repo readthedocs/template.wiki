@@ -50,4 +50,5 @@ Xem thêm 1 số bài viết nói về sản phụ khoa Pasteur
 * http://vinhdlp.over-blog.com/2018/10/phong-kham-phu-khoa-da-nang.html
 * http://khambenhdanang.blogspot.com/2018/09/phong-kham-san-phu-khoa-da-nang.html
 * https://getpocket.com/@da-khoa-pasteur/share/3716344
+* https://readthedocs.org/projects/dia-chi-phong-kham-phu-khoa-uy-tin-ha-noi/
 * http://pasteur.emyspot.com/blog/phong-kham-phu-khoa-tot-tai-da-nang.html
